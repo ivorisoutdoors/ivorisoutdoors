@@ -10,7 +10,7 @@ Hi, I'm Ivor. I'm a software engineer focusing on DevOps and Developer Experienc
 * 😄 Pronouns: [he/him](https://pronoun.is/he)
 * 🏹 Currently: Sr Developer Experience Engineer II at [Articulate](https://articulate.com/company/careers)
 * ✏️ Latest post: [From Jekyll to Hugo](https://ivorisoutdoors.com/blog/2025/01/26/from-jekyll-to-hugo/)
-* 💻 Latest commit: [fix: check status before writing file](https://github.com/ivorisoutdoors/ssh-key-sync/commit/462d51bf2a4c4ac749902a37486add1f4388837c) ([ivorisoutdoors/ssh-key-sync](https://github.com/ivorisoutdoors/ssh-key-sync))
+* 💻 Latest commit: [chore: move prek config to prek.toml (#358)](https://github.com/articulate/docker-bootstrap/commit/e48bac806c70338000fc925ba0fad0f77a73b6d3) ([articulate/docker-bootstrap](https://github.com/articulate/docker-bootstrap))
 
 ## Competencies
 
